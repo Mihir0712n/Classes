@@ -67,7 +67,7 @@ export function Gallery() {
               <span className="eyebrow-dot" aria-hidden="true" />
               Campus Life
             </span>
-            <h2 className="section-title">Inside VidyaCrest Academy</h2>
+            <h2 className="section-title">Inside Mihir Academy</h2>
             <p className="section-subtitle">
               A glimpse into our classrooms, practical workshops, study spaces,
               and student celebrations throughout the year.

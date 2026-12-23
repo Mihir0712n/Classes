@@ -11,7 +11,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "VidyaCrest Academy | AI-Powered Tuition & Aptitude Platform",
+  title: "Mihir Academy | AI-Powered Tuition & Aptitude Platform",
   description:
     "Modern tuition institute platform featuring structured courses, a free no-login AI-powered aptitude test system, downloadable PDF analytics reports, and a comprehensive admin dashboard.",
 };

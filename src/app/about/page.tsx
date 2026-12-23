@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { PublicShell } from "@/components/layout/PublicShell";
 import { SectionHeading } from "@/components/common/SectionHeading";
+import { DemoBadge } from "@/components/common/DemoBadge";
 import { useDemoData } from "@/components/common/DemoDataProvider";
 import {
   METHODOLOGY_STEPS,
@@ -61,7 +62,7 @@ export default function AboutPage() {
             <div className="relative overflow-hidden rounded-3xl border border-slate-200 shadow-elevated">
               <Image
                 src="/images/about-mentoring.jpg"
-                alt="Faculty mentoring students at VidyaCrest Academy"
+                alt="Faculty mentoring students at Mihir Academy"
                 width={720}
                 height={480}
                 className="h-[320px] w-full object-cover sm:h-[400px]"
@@ -159,6 +160,9 @@ export default function AboutPage() {
             title="Learn From Dedicated Subject Specialists"
             description="Experienced educators who teach full-time, track student analytics weekly, and stay approachable."
           />
+          <div className="mt-4 flex justify-center">
+            <DemoBadge label="Sample / Dummy Faculty Data" />
+          </div>
           <div className="mt-10 grid gap-7 md:grid-cols-3">
             {SEED_FACULTY.map((member) => (
               <article key={member.id} className="vc-card-hover overflow-hidden">

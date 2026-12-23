@@ -105,7 +105,7 @@ export function HomeView() {
             <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-navy-soft shadow-elevated">
               <Image
                 src="/images/hero-classroom.jpg"
-                alt="Students learning in a structured classroom at VidyaCrest Academy"
+                alt="Students learning in a structured classroom at Mihir Academy"
                 width={760}
                 height={520}
                 priority

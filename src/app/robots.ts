@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://vidyacrestacademy.edu.in/sitemap.xml",
+    sitemap: "https://mihiracademy.edu.in/sitemap.xml",
   };
 }

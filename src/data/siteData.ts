@@ -77,17 +77,17 @@ export interface TestimonialItem {
 }
 
 export const INSTITUTE = {
-  name: "VidyaCrest Academy",
-  shortName: "VidyaCrest",
+  name: "Mihir Academy",
+  shortName: "Mihir",
   tagline: "Academic Coaching & Board Preparation",
   foundedYear: "2011",
-  email: "admissions@vidyacrestacademy.edu.in",
-  phone: "+91 98204 51230",
-  phoneHref: "tel:+919820451230",
+  email: "nhelanimihir7@gmail.com",
+  phone: "+91 76220 76428",
+  phoneHref: "tel:+917622076428",
   /** Digits only with country code, used for wa.me links */
-  whatsappNumber: "919820451230",
+  whatsappNumber: "917622076428",
   whatsappDefaultMessage:
-    "Hello VidyaCrest Academy, I would like to enquire about admissions and batch timings.",
+    "Hello Mihir Academy, I would like to enquire about admissions and batch timings.",
   addressLine1: "3rd Floor, Saraswati Commercial Plaza",
   addressLine2: "Near City Library, MG Road, Pune - 411001, Maharashtra",
   hours: "Mon - Sat: 7:30 AM - 8:30 PM | Sun: 9:00 AM - 1:00 PM",
@@ -124,7 +124,7 @@ export const HERO_DATA = {
   primaryCta: "Explore Courses",
   secondaryCta: "Contact Us",
   image: "/images/hero-classroom.jpg",
-  imageAlt: "Students learning attentively in a modern VidyaCrest Academy classroom",
+  imageAlt: "Students learning attentively in a modern Mihir Academy classroom",
   floatingBadgeTitle: "98.4% Top Score",
   floatingBadgeSub: "Board Examinations 2026",
   stats: [
@@ -136,10 +136,10 @@ export const HERO_DATA = {
 };
 
 export const ABOUT_DATA = {
-  eyebrow: "About VidyaCrest Academy",
+  eyebrow: "About Mihir Academy",
   title: "Personal Attention Built Into Every Classroom",
   intro:
-    "Founded in 2011 by experienced board educators, VidyaCrest Academy was built on a simple conviction: students excel when concepts are made clear, doubts are resolved the same week, and batch sizes stay small enough for every learner to be noticed.",
+    "Founded in 2011 by experienced board educators, Mihir Academy was built on a simple conviction: students excel when concepts are made clear, doubts are resolved the same week, and batch sizes stay small enough for every learner to be noticed.",
   secondaryIntro:
     "Across 15 academic years, we have guided middle school, secondary, and senior secondary learners across CBSE, ICSE, and State Board curricula with disciplined study plans and supportive mentorship.",
   image: "/images/about-mentoring.jpg",
@@ -365,6 +365,7 @@ export const COURSES: CourseItem[] = [
   },
 ];
 
+// Dummy / sample faculty ("sir") data for presentation purposes
 export const FACULTY: FacultyMember[] = [
   {
     id: "rajesh-mehta",
@@ -542,7 +543,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     role: "Class 10 Topper (98.4%)",
     context: "CBSE Board 2026",
     quote:
-      "Before joining VidyaCrest, Trigonometry and Electricity used to overwhelm me. Weekly tests and Saturday doubt sessions made every chapter feel manageable. I never felt anxious entering my board exam hall.",
+      "Before joining Mihir Academy, Trigonometry and Electricity used to overwhelm me. Weekly tests and Saturday doubt sessions made every chapter feel manageable. I never felt anxious entering my board exam hall.",
     rating: 5,
     type: "Student",
   },
@@ -572,7 +573,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     role: "Parent of Sneha (96.8%)",
     context: "Class 10 ICSE",
     quote:
-      "Small batch size truly makes a difference. Teachers actually know every child's pace and weak areas. Sending both our children to VidyaCrest has been one of our best academic decisions.",
+      "Small batch size truly makes a difference. Teachers actually know every child's pace and weak areas. Sending both our children to Mihir Academy has been one of our best academic decisions.",
     rating: 5,
     type: "Parent",
   },

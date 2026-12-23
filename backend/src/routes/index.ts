@@ -15,7 +15,7 @@ export const apiRouter = Router();
 
 // Public endpoints
 apiRouter.get("/health", (_req, res) => {
-  res.json({ status: "ok", service: "vidyacrest-backend" });
+  res.json({ status: "ok", service: "mihir-academy-backend" });
 });
 apiRouter.get("/courses", listCourses);
 apiRouter.post("/enquiries", createEnquiry);

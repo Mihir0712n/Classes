@@ -17,7 +17,7 @@ export function Faculty() {
           <h2 className="section-title">Experienced Faculty Dedicated to You</h2>
           <p className="section-subtitle">
             Learn directly from approachable full-time educators who combine deep
-            subject mastery with calm, student-first mentoring.
+            subject mastery with calm, student-first mentoring. (Sample faculty data)
           </p>
         </Reveal>
 

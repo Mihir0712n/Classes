@@ -20,5 +20,5 @@ app.use("/api", apiRouter);
 app.use(errorHandler);
 
 app.listen(env.port, () => {
-  console.log(`VidyaCrest API running on http://localhost:${env.port}`);
+  console.log(`Mihir Academy API running on http://localhost:${env.port}`);
 });

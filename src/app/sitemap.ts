@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://vidyacrestacademy.edu.in";
+  const baseUrl = "https://mihiracademy.edu.in";
   const routes = [
     "",
     "/about",

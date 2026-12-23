@@ -213,7 +213,7 @@ export function EnquiryProvider({ children }: { children: ReactNode }) {
                     <input
                       id="modal-phone"
                       type="tel"
-                      placeholder="e.g., 98204 51230"
+                      placeholder="e.g., 76220 76428"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       required

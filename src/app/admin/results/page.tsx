@@ -31,7 +31,7 @@ export default function AdminResultsPage() {
   }, [state.attempts, search, categoryFilter]);
 
   const handleExport = () => {
-    downloadCsv("vidyacrest-test-results.csv", [
+    downloadCsv("mihir-academy-test-results.csv", [
       [
         "Attempt ID",
         "Student Name",

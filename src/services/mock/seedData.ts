@@ -397,6 +397,7 @@ export const SEED_COURSES: Course[] = [
   },
 ];
 
+// Dummy / sample faculty ("sir") data for presentation purposes
 export const SEED_FACULTY: FacultyMember[] = [
   {
     id: "rajesh-mehta",
@@ -511,7 +512,7 @@ export const SEED_ACHIEVEMENTS: Achievement[] = [
     metric: "Regional Honor",
     description: "Recognized for transparent reporting, ethical coaching, and measurable learner growth.",
     year: "2025",
-    studentName: "VidyaCrest Academy",
+    studentName: "Mihir Academy",
     exam: "Education Summit",
   },
 ];
@@ -533,7 +534,7 @@ export const SEED_TESTIMONIALS: Testimonial[] = [
     role: "Parent of Meera Joshi",
     context: "Competitive Prep Track",
     quote:
-      "What sets VidyaCrest apart is honesty and personal follow-up. Teachers track weekly accuracy trends and share clear improvement steps—not vague promises.",
+      "What sets Mihir Academy apart is honesty and personal follow-up. Teachers track weekly accuracy trends and share clear improvement steps—not vague promises.",
     rating: 5,
     type: "Parent",
   },
@@ -671,8 +672,8 @@ export const SEED_AI_LOGS: AIGenerationLog[] = [
 ];
 
 export const SEED_WEBSITE: WebsiteContent = {
-  instituteName: "VidyaCrest Academy",
-  shortName: "VidyaCrest",
+  instituteName: "Mihir Academy",
+  shortName: "Mihir",
   tagline: "Tuition & AI Aptitude Platform",
   foundedYear: "2011",
   heroEyebrow: "Trusted Since 2011 • AI-Assisted Learning & Assessment",
@@ -680,16 +681,16 @@ export const SEED_WEBSITE: WebsiteContent = {
   heroDescription:
     "Modern coaching for academic foundations, competitive exams, and placement readiness—paired with our instant, no-login AI-powered aptitude testing platform and personalized analytics.",
   aboutIntro:
-    "Founded in 2011 by experienced educators, VidyaCrest Academy combines disciplined small-batch classroom teaching with modern diagnostic assessment. We believe students excel when weak areas are spotted early, doubts are resolved the same week, and progress is measured transparently.",
+    "Founded in 2011 by experienced educators, Mihir Academy combines disciplined small-batch classroom teaching with modern diagnostic assessment. We believe students excel when weak areas are spotted early, doubts are resolved the same week, and progress is measured transparently.",
   aboutSecondary:
     "Across 15 academic years, we have mentored thousands of students in mathematics, reasoning, verbal communication, and programming logic—blending human mentorship with smart assessment tools.",
   mission:
     "To deliver crystal-clear, concept-first coaching supported by intelligent diagnostics and timely feedback so every learner builds measurable confidence.",
   vision:
     "To be the most trusted educational platform known for academic integrity, personalized aptitude insights, and consistently strong student outcomes.",
-  email: "admissions@vidyacrestacademy.edu.in",
-  phone: "+91 98204 51230",
-  whatsappNumber: "919820451230",
+  email: "nhelanimihir7@gmail.com",
+  phone: "+91 76220 76428",
+  whatsappNumber: "917622076428",
   addressLine1: "3rd Floor, Saraswati Commercial Plaza",
   addressLine2: "Near City Library, MG Road, Pune - 411001, Maharashtra",
   hours: "Mon – Sat: 7:30 AM – 8:30 PM | Sun: 9:00 AM – 1:00 PM",
@@ -704,7 +705,7 @@ export const SEED_WEBSITE: WebsiteContent = {
 };
 
 export const SEED_ADMIN_PROFILE: AdminProfile = {
-  name: "Dr. Rajesh Mehta",
+  name: "Mihir",
   email: "admin@demo.com",
   role: "Demo Administrator",
   lastLogin: new Date().toISOString(),

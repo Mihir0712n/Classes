@@ -33,8 +33,8 @@ import {
 import { SEED_QUESTIONS } from "@/services/mock/questionBank";
 import { SEED_ATTEMPTS } from "@/services/mock/seededAttempts";
 
-const STORAGE_KEY = "vidyacrest_demo_store_v2";
-const AUTH_KEY = "vidyacrest_admin_demo_auth";
+const STORAGE_KEY = "mihir_academy_demo_store_v1";
+const AUTH_KEY = "mihir_academy_admin_demo_auth";
 
 function getInitialState(): DemoStoreState {
   return {

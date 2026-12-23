@@ -195,7 +195,7 @@ function ContactFormContent() {
                 </a>
               </div>
               <iframe
-                title="VidyaCrest Academy Location Map"
+                title="Mihir Academy Location Map"
                 src={website.googleMapsEmbedUrl}
                 loading="lazy"
                 className="h-60 w-full border-0 bg-slate-100"
@@ -251,7 +251,7 @@ function ContactFormContent() {
                     <input
                       id="phone"
                       type="tel"
-                      placeholder="e.g. +91 98204 51230"
+                      placeholder="e.g. +91 76220 76428"
                       className="vc-input"
                       {...register("phone")}
                     />

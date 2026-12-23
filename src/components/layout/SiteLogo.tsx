@@ -9,7 +9,7 @@ interface SiteLogoProps {
 
 export function SiteLogo({
   variant = "dark",
-  instituteName = "VidyaCrest Academy",
+  instituteName = "Mihir Academy",
   tagline = "Tuition & AI Aptitude Platform",
   compact = false,
 }: SiteLogoProps) {
@@ -32,20 +32,13 @@ export function SiteLogo({
           fill={isLight ? "#FFFFFF" : "#142B4A"}
         />
         <path
-          d="M11 13.5L20 28.5L29 13.5"
+          d="M10.5 28V13.5L20 22.5L29.5 13.5V28"
           stroke={isLight ? "#142B4A" : "#FFFFFF"}
           strokeWidth="3.2"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        <path
-          d="M14.5 11.5L20 15.5L25.5 11.5"
-          stroke="#FF9F43"
-          strokeWidth="2.6"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <circle cx="20" cy="9.2" r="2" fill="#FF9F43" />
+        <circle cx="20" cy="11.5" r="2.2" fill="#FF9F43" />
       </svg>
       <span className="flex flex-col leading-tight">
         <span

@@ -7,7 +7,7 @@ import { formatDateTime, formatReadableDuration, getPerformanceBand } from "./ut
  */
 export async function downloadAttemptPdfReport(
   attempt: TestAttempt,
-  instituteName = "VidyaCrest Academy"
+  instituteName = "Mihir Academy"
 ): Promise<void> {
   const [{ default: jsPDF }, { default: autoTable }] = await Promise.all([
     import("jspdf"),
@@ -199,5 +199,5 @@ export async function downloadAttemptPdfReport(
     );
   }
 
-  doc.save(`VidyaCrest-Aptitude-Report-${attempt.id}.pdf`);
+  doc.save(`Mihir-Academy-Aptitude-Report-${attempt.id}.pdf`);
 }

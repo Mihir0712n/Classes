@@ -1,8 +1,8 @@
 {
-  "name": "vidyacrest-backend",
+  "name": "mihir-academy-backend",
   "version": "1.0.0",
   "private": true,
-  "description": "Node.js + Express + Prisma + OpenAI backend scaffold for VidyaCrest Academy",
+  "description": "Node.js + Express + Prisma + OpenAI backend scaffold for Mihir Academy",
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",

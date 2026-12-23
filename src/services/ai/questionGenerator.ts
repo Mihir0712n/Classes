@@ -384,7 +384,7 @@ export function evaluateTestAttempt(params: {
     );
   }
   recommendations.push(
-    "Schedule a free mentor feedback session with VidyaCrest Academy to convert this diagnostic into a custom weekly plan."
+    "Schedule a free mentor feedback session with Mihir Academy to convert this diagnostic into a custom weekly plan."
   );
 
   const categoryLabel =

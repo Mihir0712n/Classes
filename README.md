@@ -1,4 +1,4 @@
-# VidyaCrest Academy — AI-Powered Tuition & Aptitude Assessment Platform
+# Mihir Academy — AI-Powered Tuition & Aptitude Assessment Platform
 
 A modern, client-presentation-ready educational platform built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**, featuring a free no-login **AI-Powered Aptitude Testing Engine**, instant **PDF Performance Reports**, a **6-page public website**, a full **Admin Dashboard**, and a production-ready **Node.js + Express + Prisma + PostgreSQL + OpenAI** backend scaffold.
 
