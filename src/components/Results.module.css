@@ -1,0 +1,249 @@
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: clamp(2.5rem, 4.5vw, 3.5rem);
+}
+
+.statCard {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+}
+
+.statValue {
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  font-weight: 800;
+  color: var(--orange);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.statLabel {
+  font-family: var(--font-heading);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.statDetail {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin-top: 0.2rem;
+}
+
+.toppersHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.subTitle {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 0.25rem;
+}
+
+.subText {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.filterGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filterBtn {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 0.48rem 0.92rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filterBtn:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+  color: var(--white);
+}
+
+.filterBtn.filterBtnActive,
+.filterBtn.filterBtnActive:hover {
+  background-color: var(--orange);
+  border-color: var(--orange);
+  color: var(--navy-dark);
+  font-weight: 700;
+}
+
+.toppersGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin-bottom: clamp(2.5rem, 4vw, 3.25rem);
+}
+
+.topperCard {
+  background-color: var(--white);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  color: var(--ink);
+  box-shadow: var(--shadow-md);
+  border-bottom: 3px solid var(--orange);
+  transition: transform 0.22s ease;
+}
+
+.topperCard:hover {
+  transform: translateY(-3px);
+}
+
+.topperTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+}
+
+.trophyIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background-color: var(--orange-soft);
+  color: var(--orange-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.yearBadge {
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--navy);
+  background-color: var(--navy-soft);
+  padding: 0.24rem 0.62rem;
+  border-radius: var(--radius-pill);
+}
+
+.score {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.studentName {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--navy) !important;
+  margin-bottom: 0.15rem;
+}
+
+.exam {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--orange-hover);
+  margin-bottom: 0.65rem;
+}
+
+.highlight {
+  font-size: 0.86rem;
+  color: var(--muted);
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+}
+
+/* Achievements Strip */
+.achieveGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.achieveCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.achieveIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(245, 166, 35, 0.16);
+  color: var(--orange);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.achieveMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.25rem;
+}
+
+.achieveMetric {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--orange);
+}
+
+.achieveYear {
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.achieveTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.3rem;
+}
+
+.achieveDesc {
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .toppersGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .achieveGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 580px) {
+  .statsGrid,
+  .toppersGrid {
+    grid-template-columns: 1fr;
+  }
+}

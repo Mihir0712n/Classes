@@ -1,0 +1,36 @@
+.fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 450;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #16794f;
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.78rem 1.15rem;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 8px 22px rgba(22, 121, 79, 0.34);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fab:hover {
+  transform: translateY(-2px);
+  background-color: #11623f;
+  box-shadow: 0 12px 26px rgba(22, 121, 79, 0.42);
+}
+
+@media (max-width: 560px) {
+  .fab {
+    right: 14px;
+    bottom: 14px;
+    padding: 0.8rem;
+  }
+
+  .label {
+    display: none;
+  }
+}

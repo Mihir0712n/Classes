@@ -1,0 +1,222 @@
+// VidyaCrest Academy — PostgreSQL Database Schema (Prisma ORM)
+// Run `npx prisma migrate dev` inside `backend/` after configuring DATABASE_URL.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum GenerationMode {
+  AI
+  BANK
+  HYBRID
+}
+
+enum QuestionSource {
+  BANK
+  AI
+}
+
+enum EnquiryStatus {
+  NEW
+  CONTACTED
+  ENROLLED
+  CLOSED
+}
+
+model Admin {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  role         String    @default("ADMIN")
+  lastLoginAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model Category {
+  id          String     @id @default(cuid())
+  slug        String     @unique
+  name        String
+  description String
+  enabled     Boolean    @default(true)
+  colorHex    String     @default("#315EFB")
+  questions   Question[]
+  courses     Course[]
+  tests       Test[]
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+}
+
+model Course {
+  id               String    @id @default(cuid())
+  slug             String    @unique
+  title            String
+  categoryLabel    String
+  badge            String?
+  shortDescription String
+  fullDescription  String
+  duration         String
+  eligibility      String
+  fees             String
+  schedule         String?
+  batchSize        String?
+  mode             String    @default("Hybrid")
+  active           Boolean   @default(true)
+  popular          Boolean   @default(false)
+  highlights       String[]
+  categoryId       String?
+  category         Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+}
+
+model Question {
+  id               String            @id @default(cuid())
+  categoryId       String
+  category         Category          @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  difficulty       Difficulty
+  prompt           String
+  explanation      String
+  source           QuestionSource    @default(BANK)
+  isActive         Boolean           @default(true)
+  options          QuestionOption[]
+  attemptQuestions AttemptQuestion[]
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+}
+
+model QuestionOption {
+  id         String   @id @default(cuid())
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  optionText String
+  sortOrder  Int
+  isCorrect  Boolean  @default(false)
+
+  @@unique([questionId, sortOrder])
+}
+
+model Test {
+  id              String         @id @default(cuid())
+  title           String
+  categoryId      String?
+  category        Category?      @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  difficulty      Difficulty     @default(MEDIUM)
+  questionCount   Int            @default(10)
+  durationMinutes Int            @default(15)
+  mode            GenerationMode @default(HYBRID)
+  negativeMarking Boolean        @default(false)
+  negativePenalty Float          @default(0.25)
+  attempts        TestAttempt[]
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+}
+
+model TestAttempt {
+  id               String             @id @default(cuid())
+  testId           String?
+  test             Test?              @relation(fields: [testId], references: [id], onDelete: SetNull)
+  studentName      String             @default("Guest Student")
+  studentEmail     String?
+  studentPhone     String?
+  categoryLabel    String
+  difficulty       Difficulty
+  mode             GenerationMode
+  totalQuestions   Int
+  durationMinutes  Int
+  timeTakenSeconds Int
+  correctCount     Int
+  incorrectCount   Int
+  unansweredCount  Int
+  score            Float
+  percentage       Int
+  autoSubmitted    Boolean            @default(false)
+  submittedAt      DateTime           @default(now())
+  questions        AttemptQuestion[]
+  answers          AttemptAnswer[]
+  report           PerformanceReport?
+  enquiries        Enquiry[]
+}
+
+model AttemptQuestion {
+  id            String      @id @default(cuid())
+  attemptId     String
+  attempt       TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  questionId    String?
+  question      Question?   @relation(fields: [questionId], references: [id], onDelete: SetNull)
+  orderIndex    Int
+  promptSnap    String
+  optionsSnap   Json
+  correctIndex  Int
+  explanation   String
+  categoryName  String
+  source        QuestionSource @default(BANK)
+
+  @@unique([attemptId, orderIndex])
+}
+
+model AttemptAnswer {
+  id              String      @id @default(cuid())
+  attemptId       String
+  attempt         TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  questionOrder   Int
+  selectedIndex   Int?
+  isCorrect       Boolean?
+  markedForReview Boolean     @default(false)
+
+  @@unique([attemptId, questionOrder])
+}
+
+model PerformanceReport {
+  id                String      @id @default(cuid())
+  attemptId         String      @unique
+  attempt           TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  aiSummary         String
+  categoryBreakdown Json
+  strengths         String[]
+  weaknesses        String[]
+  recommendations   String[]
+  pdfUrl            String?
+  generatedAt       DateTime    @default(now())
+}
+
+model Enquiry {
+  id             String        @id @default(cuid())
+  name           String
+  email          String
+  phone          String
+  courseInterest String
+  message        String
+  source         String        @default("Contact Form")
+  status         EnquiryStatus @default(NEW)
+  attemptId      String?
+  attempt        TestAttempt?  @relation(fields: [attemptId], references: [id], onDelete: SetNull)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+}
+
+model AIGenerationLog {
+  id             String         @id @default(cuid())
+  categoryLabel  String
+  difficulty     Difficulty
+  mode           GenerationMode
+  requestedCount Int
+  generatedCount Int
+  model          String
+  latencyMs      Int
+  status         String
+  errorMessage   String?
+  createdAt      DateTime       @default(now())
+}
